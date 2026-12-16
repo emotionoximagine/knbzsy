@@ -1,0 +1,17 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "proton_agent_app"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "proton"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { workspace = true, features = ["signal", "sync"] }
+proton_agent_grpc = { path = "../grpc" }
+console = "0.16.3"
+clap = { version = "4", features = ["derive"] }
+rustyline = "14"
+anyhow = "1"

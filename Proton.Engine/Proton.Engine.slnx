@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Proton.App/Proton.App.csproj" />
+    <Project Path="src/Proton.Backtesting/Proton.Backtesting.csproj" />
+    <Project Path="src/Proton.Brokers.Alpaca/Proton.Brokers.Alpaca.csproj" />
+    <Project Path="src/Proton.Core/Proton.Core.csproj" />
+    <Project Path="src/Proton.Database.Parquet/Proton.Database.Parquet.csproj" />
+    <Project Path="src/Proton.Database.Redis/Proton.Database.Redis.csproj" />
+    <Project Path="src/Proton.Indicators/Proton.Indicators.csproj" />
+    <Project Path="src/Proton.MarketDataIngestion/Proton.MarketDataIngestion.csproj" />
+    <Project Path="src/Proton.Repl/Proton.Repl.csproj" />
+    <Project Path="src/Proton.TradeExecution/Proton.TradeExecution.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Proton.Backtesting.Tests/Proton.Backtesting.Tests.csproj" />
+    <Project Path="tests/Proton.Core.Tests/Proton.Core.Tests.csproj" />
+    <Project Path="tests/Proton.Indicators.Tests/Proton.Indicators.Tests.csproj" />
+    <Project Path="tests/Proton.Repl.Tests/Proton.Repl.Tests.csproj" />
+    <Project Path="tests/Proton.TradeExecution.Tests/Proton.TradeExecution.Tests.csproj" />
+  </Folder>
+</Solution>
